@@ -1,0 +1,639 @@
+[
+  {
+    "id": "dev-01",
+    "split": "dev",
+    "kind": "paraphrase",
+    "question": "What happens when I close an FD within 7 days?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_f377b1fe289c010f36d437f9",
+        "chunk_db46cf3dc07b79fe8daa22c8",
+        "chunk_9069e493086a4315da343153",
+        "chunk_e5fba3768b007cdf1b583aaa",
+        "chunk_05b3d4302f597d17c0ddd27d",
+        "chunk_77f49f9c320a1832f3d6e66e",
+        "chunk_0a6fd59d5f68d3379a65c2db",
+        "chunk_ce0bc8cd7c696b1735fe19c2",
+        "chunk_033e2d4897da231ede0abaf1",
+        "chunk_f67bbc564b2b7a21dc623a67",
+        "chunk_6ae85f6493561ab070396e80"
+      ]
+    ]
+  },
+  {
+    "id": "dev-02",
+    "split": "dev",
+    "kind": "text",
+    "question": "What is the TDS rate on deposit interest when PAN is not linked?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_8798707e5b67604e76e557a2"
+      ]
+    ]
+  },
+  {
+    "id": "dev-03",
+    "split": "dev",
+    "kind": "text",
+    "question": "How long do mutual fund redemption proceeds take to reach savings?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_0a740478b577b6e527da8856"
+      ]
+    ]
+  },
+  {
+    "id": "dev-04",
+    "split": "dev",
+    "kind": "faq",
+    "question": "Is it possible to trade Bitcoin using FinBase?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_381f02b3702a151167c6164d",
+        "chunk_0de51247fdd66e0f77a7edff",
+        "chunk_e07a70efb46de5f37933c57a",
+        "chunk_530f8f675616179a8d98feae",
+        "chunk_a22ef2f1169fe519a41ebe94",
+        "chunk_d815234f86faa4bdfbe00a0e",
+        "chunk_15800009615034c14bb42852",
+        "chunk_eb8a21df057e8f8ce69ecd1e",
+        "chunk_229bfa7792f6989cdef896cf",
+        "chunk_1596b614c184bda5d231cae8",
+        "chunk_9abde7fea3ea4185ffd5c018"
+      ]
+    ]
+  },
+  {
+    "id": "dev-05",
+    "split": "dev",
+    "kind": "text",
+    "question": "How many outbound UPI payments can I make in a rolling 24-hour period?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_22090fe377c64497ece8dae6"
+      ]
+    ]
+  },
+  {
+    "id": "dev-06",
+    "split": "dev",
+    "kind": "faq",
+    "question": "Can I take back a completed UPI transfer if I picked the wrong payee?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_0564dba9f376e467248f939d",
+        "chunk_ac8cc0a83d61d099cf83b937",
+        "chunk_79e77a99f2834846dc24cba2",
+        "chunk_c9168b9f0611a63808dff492",
+        "chunk_483930c3af6d05049966dcb0",
+        "chunk_ee978965e4e96d3638718131",
+        "chunk_df7f9f91cd4357a831e5303c",
+        "chunk_1e7b5cf2d54cecf014498de6",
+        "chunk_91a81f2c0d393131b6020aad",
+        "chunk_1b4c2b6db750458a80819970"
+      ]
+    ]
+  },
+  {
+    "id": "dev-07",
+    "split": "dev",
+    "kind": "table",
+    "question": "For PAY-ERR-502, what does U30 mean and when should the customer retry?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_603f3b5ddcf9e358b848976f"
+      ]
+    ]
+  },
+  {
+    "id": "dev-08",
+    "split": "dev",
+    "kind": "text",
+    "question": "Which purchases are excluded from Neo cashback?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_2a4c8a954491743813be2e47"
+      ]
+    ]
+  },
+  {
+    "id": "dev-09",
+    "split": "dev",
+    "kind": "paraphrase",
+    "question": "Can I use all my Luxe domestic airport lounge visits in one quarter?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_54b41818d81179e8ebc43448",
+        "chunk_a149d6ecb544090a47774ea8",
+        "chunk_70a4e77cefa07caaa1e28126",
+        "chunk_00818288662b4cdf86cd124e",
+        "chunk_df289fe097e1b18d9d35cacb",
+        "chunk_34a0a4b22c1e68cf8eac941a",
+        "chunk_d773276840a54baa356c1ce0",
+        "chunk_3079640d77228cc70976d9a7",
+        "chunk_2d2e9e2160633955a7d83639",
+        "chunk_b8bd0a5ff4b6a9de79ab6a72",
+        "chunk_4332bf544756f1e780d11410"
+      ]
+    ]
+  },
+  {
+    "id": "dev-10",
+    "split": "dev",
+    "kind": "table",
+    "question": "Which threshold and risk action apply to CC-SEC-401?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_40741b41498d147aba5bf3c8"
+      ]
+    ]
+  },
+  {
+    "id": "dev-11",
+    "split": "dev",
+    "kind": "table",
+    "question": "How many partner ATM withdrawals are free each month?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_fc8b0c5c7772e0132df0a3c5"
+      ]
+    ]
+  },
+  {
+    "id": "dev-12",
+    "split": "dev",
+    "kind": "faq",
+    "question": "On which dates is interest credited to the savings account?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_fddf07972f59c0a56a60022b",
+        "chunk_1e466f2636466c17a5e82eae",
+        "chunk_232dc89981b1c494c728a80b",
+        "chunk_4ee1a1c5feffa9b18e7eb674",
+        "chunk_bf3714e36aeea39eda5bcb65",
+        "chunk_9f67ec209ac64f838bf99707",
+        "chunk_debd80df4a2eb8ad96428496",
+        "chunk_6cef992b32a656af6ce755c5",
+        "chunk_6ac4274e8d52f9814cb6839f",
+        "chunk_cccf22f08d139706b02e92c2"
+      ]
+    ]
+  },
+  {
+    "id": "dev-13",
+    "split": "dev",
+    "kind": "paraphrase",
+    "question": "If the fifth falls on a bank holiday, when is my personal loan EMI debited?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_b6a9d3609ddcd61d5b03a5b8"
+      ]
+    ]
+  },
+  {
+    "id": "dev-14",
+    "split": "dev",
+    "kind": "table",
+    "question": "What salary variance triggers escalation under MET-PL-702 and how long is allowed to fix it?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_3aee42fb45f4e6eaccca70ce"
+      ]
+    ]
+  },
+  {
+    "id": "dev-15",
+    "split": "dev",
+    "kind": "cross_document",
+    "question": "Compare the minimum balance rule for digital savings with the minimum bureau score for a personal loan.",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_155f9a0413a96fa927539136",
+        "chunk_2228bc9495fa4acd441953f4",
+        "chunk_8e937e5ab2d248363345f8ef",
+        "chunk_ecaeafbdade948166cab890c",
+        "chunk_de9b64f09c97917c17e17d6c",
+        "chunk_1667b3688f33ddb3b1d9ccda",
+        "chunk_debf5d04b0fe18211b1a2ed4",
+        "chunk_6c168173e0e7762c3363c97a",
+        "chunk_11765ba8b625ce0cb09ebc1c",
+        "chunk_3afdab9fbd921ba7a9e1ce98",
+        "chunk_2343c6ac31591f79f5dda0ed"
+      ],
+      [
+        "chunk_332b6b0c3eaeb6c396bd6248",
+        "chunk_3675e8a33da78857b4198751",
+        "chunk_e8f29dac4eeb5595a5811ddf",
+        "chunk_2788a0e3eaa8e8b9e88f4754",
+        "chunk_549d15dad30f09c7f4c96c91",
+        "chunk_8288dad1dc6a148482e3e500",
+        "chunk_653252efcaf251a258f414a7",
+        "chunk_f6a06a2a9f0eccf2eb9ff745",
+        "chunk_a1d7da2864340943caa8694d",
+        "chunk_8efa82910b4b9cdfe9973b13",
+        "chunk_72bbd01a078f3ddeeec08408"
+      ]
+    ]
+  },
+  {
+    "id": "dev-16",
+    "split": "dev",
+    "kind": "cross_document",
+    "question": "Which credit card payment networks are supported and what original PAN document is needed on a video KYC call?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_197ac3fbed6afb7605f4477a"
+      ],
+      [
+        "chunk_d699c4b78ce81ee1d1212950",
+        "chunk_d0a3b52eeca71d51028a5ca6",
+        "chunk_d36dd6e9a58d843cae730182",
+        "chunk_2e0428322ecfdd1d541140b2",
+        "chunk_3d1681e5c195a224fed158af",
+        "chunk_45c6cf7a1db82ae7d3e4c0ab",
+        "chunk_c958064b9ba6d256f2954a56",
+        "chunk_ce7ad66ad7914c986ea43fd1",
+        "chunk_025f6d5f02d80c8b7bef4ce2",
+        "chunk_fd597fbb2717a25af3d2b142",
+        "chunk_17377bffe8d11c930c5893e3",
+        "chunk_bb3f8a734e291c5913eefdf6",
+        "chunk_bcd1ae7dcfa14e880075f00f",
+        "chunk_c29b2c3a2b18d7a5f181d27d",
+        "chunk_4a91f814ed583287af4697c3",
+        "chunk_d9a095f494c03d99a3abddd2",
+        "chunk_76b51ba92459903a5c7373d8",
+        "chunk_bb8dc5efe806cf154e0e0f62",
+        "chunk_f1ab82386ef45d4fd08ae5ec",
+        "chunk_afde8eee608cd15234862f11",
+        "chunk_0df746023e198aa4ebae567c"
+      ]
+    ]
+  },
+  {
+    "id": "dev-17",
+    "split": "dev",
+    "kind": "unsupported",
+    "question": "Can FinBase send a new cheque book to a UK address?",
+    "status": "unsupported",
+    "gold_groups": []
+  },
+  {
+    "id": "dev-18",
+    "split": "dev",
+    "kind": "unsupported",
+    "question": "What is the current GBP to INR exchange rate?",
+    "status": "unsupported",
+    "gold_groups": []
+  },
+  {
+    "id": "dev-19",
+    "split": "dev",
+    "kind": "quarantined_only",
+    "question": "What is the exact spending threshold and time window for a Luxe annual fee waiver?",
+    "status": "quarantined_only",
+    "gold_groups": [],
+    "review_location": "sample_3.pdf §1.2 p.2"
+  },
+  {
+    "id": "dev-20",
+    "split": "dev",
+    "kind": "quarantined_only",
+    "question": "What is the exact minimum salary a salaried personal loan applicant needs?",
+    "status": "quarantined_only",
+    "gold_groups": [],
+    "review_location": "sample_5.pdf §2.2 p.2"
+  },
+  {
+    "id": "test-01",
+    "split": "test",
+    "kind": "text",
+    "question": "What purity is the digital gold and who manages its vaults?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_157c6357d4c50536c4de46f4"
+      ]
+    ]
+  },
+  {
+    "id": "test-02",
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How little digital gold can I convert into coins for home delivery?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_8c18d3b5554f78d91080da7c"
+      ]
+    ]
+  },
+  {
+    "id": "test-03",
+    "split": "test",
+    "kind": "faq",
+    "question": "How soon can I get provisional credit while a merchant dispute goes through arbitration?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_26317ce41b02109dc33a7143",
+        "chunk_326ad85874b5652e9e0b36fb",
+        "chunk_05da6eb4e38b9fe4cfb42906",
+        "chunk_ac635fff96c25d3a23b9e87f",
+        "chunk_dbedeafc3aed9ace87225c7f",
+        "chunk_40c866f537c12f9391547c02",
+        "chunk_c5cfbdc9a6ba037a69037674",
+        "chunk_4dcfe8b355f6e4e9d3479ce7",
+        "chunk_66733f4950390c13f4e3db52",
+        "chunk_47ae6c3f1de754606671b224",
+        "chunk_35f39b098871f5e528421339"
+      ]
+    ]
+  },
+  {
+    "id": "test-04",
+    "split": "test",
+    "kind": "table",
+    "question": "Under MET-PL-803, which bureau inquiry count triggers escalation and what action follows?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_53e781697fcb69fe5eabb834"
+      ]
+    ]
+  },
+  {
+    "id": "test-05",
+    "split": "test",
+    "kind": "text",
+    "question": "When does a cardholder qualify for the interest-free grace period on purchases?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_03859c94c807c1817f72be5d"
+      ]
+    ]
+  },
+  {
+    "id": "test-06",
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "Does withdrawing cash from an ATM on credit start attracting interest immediately?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_2b047c388afd88346ec118f8"
+      ]
+    ]
+  },
+  {
+    "id": "test-07",
+    "split": "test",
+    "kind": "table",
+    "question": "What happens to an international online card attempt if the cross-border toggle is disabled?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_c68915b1997b0c0c4932d9cc",
+        "chunk_700a28b34e493fa97e2db603",
+        "chunk_0ec68cb10651d704b537c327",
+        "chunk_1829f0b2b045276448ede186",
+        "chunk_1d150fc69ba47167210d40b4",
+        "chunk_b05d16df529011962b60d40e",
+        "chunk_40872e9c80c7e3dc6bce78ce",
+        "chunk_cb9c1e91a1906c3aef4311d9",
+        "chunk_325f7bf8e9ef82c04a8df285",
+        "chunk_222f0df2b178822ffdc798ec",
+        "chunk_5d078fe31cbc1777972d6032",
+        "chunk_95b39802da6dd3167783f9ee",
+        "chunk_45983f1c56384d6d7a829554",
+        "chunk_c132ecae69c0f5b3f8917191",
+        "chunk_638e289722389f1e2fddead7",
+        "chunk_4acd6d27f2f8cf1b17536d5d",
+        "chunk_a42833d9f76cc0723f54e3ba"
+      ]
+    ]
+  },
+  {
+    "id": "test-08",
+    "split": "test",
+    "kind": "faq",
+    "question": "Can I temporarily lock a misplaced credit card and then unlock it in the app?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_916a82d498f99526e9f30545",
+        "chunk_deee080f1008472a042365c8",
+        "chunk_8cdbf35d04800a61789f2585",
+        "chunk_c742ed129776415259c55ba2",
+        "chunk_507e8d7d4941f980362c814b",
+        "chunk_cc9b937db55f03b38611410b",
+        "chunk_17e7a9f6d5771394e457668b",
+        "chunk_fe6cbb7c26ec25fb9e1f3260",
+        "chunk_16bb64819610d11f1bff117c",
+        "chunk_19d33e3004a1265a7067cb17"
+      ]
+    ]
+  },
+  {
+    "id": "test-09",
+    "split": "test",
+    "kind": "text",
+    "question": "Is there an upper cap on NEFT and RTGS transfers for Full-KYC savings accounts?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_b047d408044b37b44ddd7b3f"
+      ]
+    ]
+  },
+  {
+    "id": "test-10",
+    "split": "test",
+    "kind": "table",
+    "question": "Which monthly finance charge is listed across all three cards in the master fee schedule?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_efbfe0cd9b23b1c09de5f25e"
+      ]
+    ]
+  },
+  {
+    "id": "test-11",
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "I have a CIBIL score of 760. Which personal loan APR range applies?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_ae2975ccc05b15df374f4062"
+      ]
+    ]
+  },
+  {
+    "id": "test-12",
+    "split": "test",
+    "kind": "text",
+    "question": "When are credit reporting bureaus updated after final loan closure?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_4e4adf0db691a7b78910f88c"
+      ]
+    ]
+  },
+  {
+    "id": "test-13",
+    "split": "test",
+    "kind": "table",
+    "question": "Which audit body and frequency are listed for Mobile App VAPT?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_16d4ded4306bdb83a2c3f91a",
+        "chunk_393543336cb5af509d707a19",
+        "chunk_a57d53a43b88c71c00bb4fe2",
+        "chunk_f49c83fbfb7e2b957499514b",
+        "chunk_f8754e9964ab891b1471dc6e",
+        "chunk_c68ee20246c964650ef40acc",
+        "chunk_2e665e0ad4b78c67408a9209",
+        "chunk_9f5f77380a2b43165b043518",
+        "chunk_2b66052660d0aca717765dc8",
+        "chunk_c08cb9b0f3e58e13c5d9c8d8",
+        "chunk_44fcf9d215d4a9d496ccb881",
+        "chunk_7f6a0d0cd02d3713d5695b7c",
+        "chunk_ea64b8e524b601c8e1f200dd",
+        "chunk_0697650d9ed17c66755a679a"
+      ]
+    ]
+  },
+  {
+    "id": "test-14",
+    "split": "test",
+    "kind": "faq",
+    "question": "What are the accepted officially valid documents for KYC?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_bbfe75f13171c2a688b24ac0",
+        "chunk_5b5c94c0f4702430765f0e35",
+        "chunk_77323fddd1e3ef26efae2edf",
+        "chunk_b8b88944b4d73c43d91b1703",
+        "chunk_37f559e2675a92f2b039385e",
+        "chunk_dbdf48110af64698273340aa",
+        "chunk_d79f86c9a1891daea98fb90a",
+        "chunk_cf9b908f76f3c3fd3cdd03d9",
+        "chunk_9b85e901639a6be4b2326972",
+        "chunk_9305e4cded42287581cd5383"
+      ]
+    ]
+  },
+  {
+    "id": "test-15",
+    "split": "test",
+    "kind": "cross_document",
+    "question": "What does the virtual debit card cost and are peer-to-peer UPI payments charged?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_a010914f2023a68dd23abd7f",
+        "chunk_37d130d49ff8568e57475795",
+        "chunk_e988a3a84eb51e677fe2c5e0",
+        "chunk_fad908405ffc886133715ec5",
+        "chunk_6b0a295e6e7a8e87d2cfb884",
+        "chunk_111c3a2a67cadbec3a799008",
+        "chunk_3cde80a59f0ae676648bd06d",
+        "chunk_000f031092c33287a55a7660",
+        "chunk_2fa049573b7d5d825c979697",
+        "chunk_51fd157452db2b9558fc15d2"
+      ],
+      [
+        "chunk_d437c8d6ecdf8df9640ce55e",
+        "chunk_43de5d68b323506482aca4c8",
+        "chunk_2f73f1a4d4619f9dfb8bcca3",
+        "chunk_cbd5bd475d8ce89e96969025",
+        "chunk_b4ce0f547060a0b7e56512f1",
+        "chunk_ac08f98b66fef6e4f8112f30",
+        "chunk_429904c2bd48a1034da33e9c",
+        "chunk_f70fba018485e83bf834b29f",
+        "chunk_eafcefa50cf3a4a564831095",
+        "chunk_f1b295808865a99d36dcbf52"
+      ]
+    ]
+  },
+  {
+    "id": "test-16",
+    "split": "test",
+    "kind": "cross_document",
+    "question": "How long until an unused account becomes dormant and how long does a personal loan Level 1 grievance take?",
+    "status": "answerable",
+    "gold_groups": [
+      [
+        "chunk_d7d9034947dbcb773d40c4ea",
+        "chunk_7f898b7526b9e6b99c7d4097",
+        "chunk_0bbd22119e9ca43253291d2a",
+        "chunk_c1da588699f6f907ab8ca4ac",
+        "chunk_b73a9c4e8190dc6bf1b20755",
+        "chunk_761e86f8c22508fc85c25d85",
+        "chunk_99ebbed62fef3433f7a2c983",
+        "chunk_4c8249f1a8c1f26293d9b7df",
+        "chunk_ceaa399311fa03205fcf7982",
+        "chunk_3013b6f68b758ee47f908ff1",
+        "chunk_a74d0608ddecc90155cb17a4"
+      ],
+      [
+        "chunk_69197c3764521765faa5059b"
+      ]
+    ]
+  },
+  {
+    "id": "test-17",
+    "split": "test",
+    "kind": "unsupported",
+    "question": "Which branches offer safe deposit lockers in Pune?",
+    "status": "unsupported",
+    "gold_groups": []
+  },
+  {
+    "id": "test-18",
+    "split": "test",
+    "kind": "unsupported",
+    "question": "How can I add a family member to my travel insurance policy?",
+    "status": "unsupported",
+    "gold_groups": []
+  },
+  {
+    "id": "test-19",
+    "split": "test",
+    "kind": "quarantined_only",
+    "question": "Which exact savings balance thresholds separate the interest rate slabs?",
+    "status": "quarantined_only",
+    "gold_groups": [],
+    "review_location": "sample_4.pdf §2 pp.1–2"
+  },
+  {
+    "id": "test-20",
+    "split": "test",
+    "kind": "uncertain",
+    "question": "What exact foreclosure percentage applies at the 24-month boundary on my personal loan?",
+    "status": "uncertain",
+    "gold_groups": [],
+    "review_location": "sample_5.pdf §6.2 p.3"
+  }
+]

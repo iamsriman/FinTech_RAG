@@ -1,0 +1,74 @@
+[data-testid=stHeader] {background:transparent;height:3rem}
+[data-testid=stMainMenu] {display:none}
+[data-testid=stSidebar] {border-right:1px solid #e0e8ef;min-width:268px;max-width:300px}
+[data-testid=stSidebarUserContent] {padding:1rem 1.35rem 2rem}
+[data-testid=stSidebar] [data-testid=stVerticalBlock] {gap:.35rem}
+[data-testid=stSidebar] button[kind=primary] {min-height:46px;background:#00796f;border-color:#00796f;font-weight:600}
+[data-testid=stSidebar] button[kind=primary]:hover {background:#00665d}
+[data-testid=stSidebar] button[kind=tertiary] {justify-content:flex-start;padding:.7rem .85rem;min-height:44px}
+[data-testid=stSidebar] button[kind=tertiary]:hover {background:#e5eeef;color:#00655e}
+[data-testid=stSidebar] button[kind=tertiary] [data-testid=stIconMaterial] {color:#42617b;margin-right:.42rem}
+[data-testid=stSidebar] hr {margin:1rem 0}
+[data-testid=stSidebar] details {border:none}
+[data-testid=stSidebar] summary {padding-left:.55rem}
+.topic-title {margin:1.9rem 0 .6rem .78rem;font-weight:650;letter-spacing:1.4px;text-transform:uppercase;color:#596e82;font-size:.73rem}
+[data-testid=stMainBlockContainer], [data-testid=stBottomBlockContainer] {max-width:930px;padding-left:3.4rem;padding-right:3.4rem;margin:auto}
+[data-testid=stMainBlockContainer] {padding-top:2.3rem;padding-bottom:1.3rem}
+.brand {display:flex;align-items:center;gap:12px;letter-spacing:-.55px;font-size:1.23rem;padding-bottom:1.15rem;border-bottom:1px solid #e4ebf0}
+.intro {display:flex;align-items:center;justify-content:space-between;gap:8px;margin:clamp(36px,7vh,76px) 0 2.45rem}
+.intro h1 {padding:0!important;font-size:clamp(2rem,3.5vw,3.25rem);letter-spacing:-.05em;line-height:1.09;font-weight:720;color:#112f4d}
+.intro p {max-width:390px;margin:1.1rem 0 0;line-height:1.55;color:#54697d;font-size:1.03rem}
+.intro img {width:39%;flex-shrink:0}
+.suggest-title {font-size:1rem;font-weight:650;letter-spacing:-.2px}
+[class*="st-key-suggest_"] button {min-height:94px;text-align:left;justify-content:flex-start;background:white;box-shadow:0 2px 5px #193b5910;border:1px solid #dce5eb;border-radius:15px;padding:1rem 1.1rem;gap:.9rem}
+[class*="st-key-suggest_"] button p {font-size:.96rem;line-height:1.45;font-weight:500;text-align:left}
+[class*="st-key-suggest_"] button:hover {border-color:#00857b;box-shadow:0 4px 14px #06797412;background:#f9fdfc;color:#083d46}
+[class*="st-key-suggest_"] [data-testid=stIconMaterial] {display:inline-flex;align-items:center;justify-content:center;background:#e2f5f1;color:#00786f;border-radius:11px;width:40px;height:40px;min-width:40px;font-size:1.45rem}
+[class*="st-key-suggest_"] button:after {content:"↗";margin-left:auto;color:#648094;font-size:1.1rem}
+.brand img {width:38px;height:38px}
+.intro h1 {margin:0!important}
+.intro p {margin-top:1rem!important}
+.stChatInput[data-testid=stChatInput] > div {display:flex!important; flex-direction:row!important; align-items:center!important; width:100%!important;min-height:56px; border-radius:16px}
+.stChatInput textarea {width:100%!important;max-width:none!important}
+[class*="st-key-suggest_"] button [data-testid=stMarkdownContainer] {padding:0 .44rem 0 .8rem}
+[class*="st-key-suggest_"] button [data-testid=stIconMaterial] {margin-left:.55rem}
+[class*="st-key-suggest_"] button:after {margin-right:.4rem}
+.privacy {color:#53697d;font-size:.79rem;text-align:center;margin-top:1rem;line-height:1.45}
+[data-testid=stChatInput] {border:1px solid #b8cdd6;box-shadow:0 4px 20px #183b5712;background:#fff;border-radius:17px;min-height:58px;padding:0}
+[data-testid=stChatInput]:focus-within {border-color:#008579}
+[data-testid=stChatInputSubmitButton] {background:#00786f;color:white;border-radius:12px}
+[data-testid=stChatMessage] {padding:1.1rem;border-radius:16px}
+.fact {white-space:pre-wrap;line-height:1.65;overflow-wrap:anywhere}
+.fact b {color:#006960}
+[data-testid=stChatInput] textarea {min-height:34px!important;padding:6px!important}
+[data-testid=stBottomBlockContainer] {padding-bottom:1.5rem}
+[class*="st-key-suggest_"] button>div, [data-testid=stSidebar] button[kind=tertiary]>div {justify-content:flex-start!important;width:100%}
+[class*="st-key-suggest_"] [data-has-shortcut], [data-testid=stSidebar] [data-has-shortcut] {justify-content:flex-start;gap:13px}
+[class*="st-key-suggest_"] button>div {padding:0}
+[data-testid=stSidebar] button[kind=tertiary] [data-testid=stIconMaterial] {font-size:1.2rem}
+[data-testid=stSidebar] button[kind=tertiary] p {font-size:.96rem}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent] {padding-left:.45rem;padding-right:.45rem}
+[data-testid=stChatMessage] [data-testid=stText] {font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:800px){
+ [data-testid=stMainBlockContainer],[data-testid=stBottomBlockContainer]{padding-left:1.25rem;padding-right:1.25rem}
+ .intro {margin:2rem 0}
+ .intro img {width:31%}
+ .intro h1 {font-size:2rem}
+}
+@media(max-width:640px){
+ [data-testid=stMainBlockContainer]{padding-top:3.3rem}
+ .brand {font-size:1rem;gap:8px}
+ .brand img {width:32px}
+ .intro {position:relative;display:block;margin:1.25rem 0 1.35rem}
+ .intro img {position:absolute;right:0;top:0;width:32%}
+ .intro p {font-size:.92rem;margin-top:.8rem}
+ .intro h1 {font-size:clamp(1.55rem,7.3vw,2rem)}
+ [class*="st-key-suggest_"] button {min-height:64px;padding:.65rem .8rem;gap:.7rem}
+ [class*="st-key-suggest_"] button p {font-size:.89rem}
+ [data-testid=stMainBlockContainer] [data-testid=stVerticalBlock] {gap:.7rem}
+ .privacy {font-size:.75rem}
+}
+
+[data-testid=stChatInput]>div>div:only-child {width:100%;flex:1;min-width:0;display:flex;flex-direction:row;align-items:center}
+[data-testid=stChatInput]>div>div:only-child>div:first-child {flex:1;min-width:0}
+[data-testid=stChatInput]>div>div:only-child>div:last-child {flex:0 0 auto;width:auto}

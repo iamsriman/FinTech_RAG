@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#00786F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F7FA"
+textColor = "#132E4A"
+font = "sans serif"
+baseRadius = "0.8rem"
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+[browser]
+gatherUsageStats = false
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+enableXsrfProtection = true
+enableCORS = true
+fileWatcherType = "none"
